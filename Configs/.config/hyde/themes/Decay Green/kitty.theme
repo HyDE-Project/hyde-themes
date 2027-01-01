@@ -42,6 +42,6 @@ cursor #cbced3
 cursor_text_color #a5b6cf
 
 # Selection highlight
-selection_foreground #a5b6cf
-selection_background #1c1e27
+selection_foreground #151720
+selection_background #90ceaa
 
