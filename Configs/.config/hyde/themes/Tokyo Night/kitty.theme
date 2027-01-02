@@ -45,8 +45,8 @@ cursor #c0caf5
 cursor_text_color #1a1b26
 
 # Selection highlight
-selection_foreground none
-selection_background #28344a
+selection_foreground #24283b
+selection_background #7aa2f7
 
 # The color for highlighting URLs on mouse-over
 url_color #9ece6a
